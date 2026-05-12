@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body{
+      display:flex;
+      min-height:100vh;
+      background:#f6f3ff;
+      color:#222;
+    }
+
+    /* Sidebar */
+    .sidebar{
+      width:320px;
+      background:linear-gradient(180deg,#6c63ff,#b892ff);
+      color:white;
+      padding:40px 25px;
+      position:fixed;
+      height:100%;
+    }
+
+    .profile-circle{
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      background:white;
+      color:#6c63ff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:30px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .sidebar h1{
+      font-size:22px;
+      margin-bottom:5px;
+    }
+
+    .sidebar p{
+      font-size:14px;
+      opacity:0.9;
+      line-height:1.5;
+    }
+
+    .tags{
+      margin-top:20px;
+    }
+
+    .tag{
+      display:inline-block;
+      padding:5px 10px;
+      margin:5px 5px 0 0;
+      background:rgba(255,255,255,0.2);
+      border-radius:20px;
+      font-size:12px;
+    }
+
+    /* Main */
+    .main{
+      margin-left:320px;
+      padding:50px;
+      width:100%;
+    }
+
+    section{
+      margin-bottom:50px;
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#6c63ff;
+    }
+
+    /* cards */
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.05);
+      margin-bottom:15px;
+    }
+
+    /* timeline style */
+    .timeline{
+      border-left:3px solid #b892ff;
+      padding-left:20px;
+    }
+
+    .timeline div{
+      margin-bottom:20px;
+    }
+
+    .contact{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .contact div{
+      background:white;
+      padding:15px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    @media(max-width:900px){
+      body{
+        flex-direction:column;
+      }
+      .sidebar{
+        position:relative;
+        width:100%;
+        text-align:center;
+      }
+      .main{
+        margin-left:0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="profile-circle">D</div>
+    <h1>Dina Ismail</h1>
+    <p>
+      A creative and curious learner passionate about design, learning new technologies,
+      and building meaningful digital experiences.
+    </p>
+
+    <div class="tags">
+      <span class="tag">Creative</span>
+      <span class="tag">Learner</span>
+      <span class="tag">Design</span>
+      <span class="tag">Tech</span>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <section>
+      <h2>About Me</h2>
+      <div class="card">
+        I am a creative student passionate about gaming, game design, and interactive digital experiences. I enjoy understanding how games are built, from visuals and mechanics to user experience, and I love experimenting with ideas to create fun and engaging concepts. I also explore design and technology to improve my creative and technical skills step by step.
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="card">
+        HTML • CSS • Unreal Engine 5 • Unity • Blender 3D • Basic Programming
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="timeline">
+        <div class="card">
+          <h3>ReCo Recycling Platform</h3>
+          <p>Contributed to the development of a full-stack recycling management platform with a focus on user interface design and system functionality.</p>
+        </div>
+
+        <div class="card">
+          <h3>2.5D Game Development Project</h3>
+          <p>Currently working on a 2.5D game project focused on gameplay mechanics, environment design, and interactive user experience development.</p>
+        </div>
+         <div class="card">
+          <h3>Game UI / Interface Design Project</h3>
+          <p>Designed user interface concepts for game menus, HUD systems, and in-game interactions, focusing on usability and immersive player experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact">
+        <div>Email: dinaworn@email.com</div>
+        <div>GitHub: https://github.com/d1naa07</div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
